@@ -1,3 +1,5 @@
+#Benim Lenovo LOQ cihazım yok. Arkadaşım bu problemi yaşıyor onun için yaptım onun yüzünden deniyemiyorum çalışmazsa özür dilerim.
+
 # 💡 Lenovo LOQ Brightness Locker / Parlaklık Kilitleyici
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D7?style=flat-square&logo=windows)
