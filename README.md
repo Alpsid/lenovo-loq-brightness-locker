@@ -1,4 +1,4 @@
-#Benim Lenovo LOQ cihazım yok. Arkadaşım bu problemi yaşıyor onun için yaptım onun yüzünden deniyemiyorum çalışmazsa özür dilerim.
+# Benim Lenovo LOQ cihazım yok. Arkadaşım bu problemi yaşıyor onun için yaptım onun yüzünden deniyemiyorum çalışmazsa özür dilerim.
 
 # 💡 Lenovo LOQ Brightness Locker / Parlaklık Kilitleyici
 
